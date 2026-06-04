@@ -14,10 +14,10 @@ jobs:
       - name: Upload via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.0
         with:
-          server: ${{ secrets.FTP_HOST }}
+          server: 147.79.84.186
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          port: ${{ secrets.FTP_PORT }}
+          port: 21
           protocol: ftp
           local-dir: ./
           server-dir: ${{ secrets.FTP_REMOTE_PATH }}
