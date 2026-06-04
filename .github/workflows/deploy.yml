@@ -15,12 +15,12 @@ jobs:
         uses: SamKirkland/FTP-Deploy-Action@v4.3.0
         with:
           server: 147.79.84.186
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
+          username: ${{ secrets.FTP_USERNAME || secrets.SFTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD || secrets.SFTP_PASSWORD }}
           port: 21
           protocol: ftp
           local-dir: ./
-          server-dir: ${{ secrets.FTP_REMOTE_PATH }}
+          server-dir: ${{ secrets.FTP_REMOTE_PATH || secrets.SFTP_REMOTE_PATH }}
 
       - name: Done
         run: echo "Deployed to Hostinger"
