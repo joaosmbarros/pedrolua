@@ -5,71 +5,97 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Pedro Lua — cantor. Loja, biografia, redes e players." />
     <title>Pedro Lua</title>
-    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <h1 class="logo">Pedro Lua</h1>
-        <nav class="main-nav">
-          <a href="#bio">Sobre</a>
-          <a href="#music">Música</a>
-          <a href="#gallery">Fotos</a>
-          <a href="https://sualoja.nuvemshop.com.br" target="_blank" rel="noopener noreferrer">Loja</a>
-          <a href="#contact">Contato</a>
-        </nav>
+        <div class="header-socials">
+          <a href="#" class="icon-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" class="icon-link" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2v8.5c0 2.21 1.79 4 4 4 0 2.76-2.24 5-5 5s-5-2.24-5-5 2.24-5 5-5V2h3z"/></svg>
+          </a>
+          <a href="#" class="icon-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8z"/><polygon points="10 9 16 12 10 15 10 9" fill="currentColor"/></svg>
+          </a>
+        </div>
+
+        <div class="header-brand">
+          <span class="logo">Pedro Lua</span>
+        </div>
+
+        <div class="header-actions">
+          <a class="btn btn-shop" href="https://sualoja.nuvemshop.com.br" target="_blank" rel="noopener noreferrer">Loja</a>
+          <a href="https://open.spotify.com/artist/0jucklcpgtGGT6KJvCp92u" class="icon-link spotify-link" aria-label="Spotify" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15.5a8 8 0 0 1 16 0"/><path d="M4 12a11 11 0 0 1 16 0"/><path d="M4 8.5a14 14 0 0 1 16 0"/></svg>
+          </a>
+        </div>
       </div>
     </header>
 
     <main>
       <section id="hero" class="hero">
         <div class="container hero-inner">
-          <img src="/assets/profile.svg" alt="Foto de Pedro Lua" class="profile-photo" />
+          <img src="assets/profile.svg" alt="Foto de Pedro Lua" class="profile-photo" />
           <div class="hero-text">
             <h2>Pedro Lua</h2>
             <p class="tagline">Cantor brasileiro — música autoral, shows e merchandising.</p>
             <p class="cta">
-              <a class="btn" href="https://open.spotify.com/artist/SEU_ARTISTA_ID" target="_blank" rel="noopener noreferrer">Ouvir no Spotify</a>
+              <a class="btn" href="https://open.spotify.com/artist/0jucklcpgtGGT6KJvCp92u" target="_blank" rel="noopener noreferrer">Ouvir no Spotify</a>
               <a class="btn secondary" href="#music">Ouvir aqui</a>
             </p>
           </div>
         </div>
       </section>
 
-      <section id="bio" class="section container">
-        <h3>Biografia</h3>
+      <section id="bio" class="section container card-section">
+        <h3>Sobre Pedro Lua</h3>
         <p>
           Breve biografia do artista. Substitua este texto por um parágrafo real
           contando a trajetória, influências, lançamentos e contatos para
-          contratação.
+          contratação. Conte sua história única, as inspirações musicais e os
+          momentos mais marcantes da sua carreira como cantor.
         </p>
       </section>
 
-      <section id="music" class="section container music-grid">
-        <div class="music-item">
-          <h4>Spotify</h4>
-          <!-- Substitua TRACK_OR_ARTIST_ID pelo ID/URI real -->
-          <iframe src="https://open.spotify.com/embed/artist/SEU_ARTISTA_ID" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
-        </div>
-        <div class="music-item">
-          <h4>Vídeo</h4>
-          <!-- Substitua VIDEO_ID pelo ID do YouTube -->
-          <div class="video-wrap">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+      <section id="music" class="section container">
+        <h3 style="text-align: center; margin-bottom: 2.5rem;">Ouça Minha Música</h3>
+        <div class="music-grid">
+          <div class="music-item">
+            <h4>Spotify</h4>
+            <!-- Substitua TRACK_OR_ARTIST_ID pelo ID/URI real -->
+            <iframe src="https://open.spotify.com/embed/artist/0jucklcpgtGGT6KJvCp92u" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+          </div>
+          <div class="music-item">
+            <h4>Vídeo</h4>
+            <!-- Substitua VIDEO_ID pelo ID do YouTube -->
+            <div class="video-wrap">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/7PRR1EuNF4s" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="gallery" class="section container gallery">
+      <section id="gallery" class="section container card-section">
         <h3>Fotos</h3>
-        <div class="photos">
-          <img src="/assets/profile.svg" alt="Foto 1" />
-          <img src="/assets/profile.svg" alt="Foto 2" />
-          <img src="/assets/profile.svg" alt="Foto 3" />
+        <div class="carousel">
+          <div class="carousel-track">
+            <article class="carousel-slide">
+              <img src="assets/foto1.jpg" alt="Foto 1" />
+            </article>
+            <article class="carousel-slide">
+              <img src="assets/foto2.jpg" alt="Foto 2" />
+            </article>
+            <article class="carousel-slide">
+              <img src="assets/foto3.jpg" alt="Foto 3" />
+            </article>
+          </div>
         </div>
       </section>
 
-      <section id="contact" class="section container">
+      <section id="contact" class="section container contact-panel">
         <h3>Contato & Redes</h3>
         <p>Agendamento de shows e parcerias: <a href="mailto:booking@pedrolua.com.br">booking@pedrolua.com.br</a></p>
         <p class="socials">
@@ -81,9 +107,11 @@
     </main>
 
     <footer class="site-footer">
-      <div class="container">
+      <div class="container footer-inner">
         <small>© Pedro Lua — Todos os direitos reservados</small>
+        <a class="btn btn-whatsapp" href="https://wa.me/55" target="_blank" rel="noopener noreferrer">CONTATO</a>
       </div>
     </footer>
+    <script src="scripts/main.js"></script>
   </body>
 </html>
